@@ -40,4 +40,5 @@ To highlight the differences between **Customer** and **Subscribers** habit, thi
 - Promotion campaign and advertisement should be available on social networks and digital media.
 
 # Files included
-_updating_
+- Excel file contains the Pivot table of cleaned data, along with visualizations by user types and by usage over years
+- PDF file contains the detailed case study slideshow regarding Cyclistic.
